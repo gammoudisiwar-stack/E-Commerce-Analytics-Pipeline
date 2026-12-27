@@ -46,3 +46,7 @@ archive/
 archive.zip
 *.zip
 Projet BigData.txt
+
+# Réglages locaux
+docker/docker-compose.override.yml
+checkpoint_top5/

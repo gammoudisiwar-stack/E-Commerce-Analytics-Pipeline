@@ -6,6 +6,9 @@ Résultats identiques à ProductCount et CategoryRevenue.
 import pandas as pd
 import sys
 
+# Console Windows (cp1252) : forcer UTF-8 pour les cadres et les accents
+sys.stdout.reconfigure(encoding="utf-8")
+
 path = sys.argv[1] if len(sys.argv) > 1 else "data/ecommerce_sales_34500.csv"
 df = pd.read_csv(path)
 
